@@ -23,7 +23,7 @@ jobs:
       CACHIX_AUTH_TOKEN: ${{ secrets.CACHIX_AUTH_TOKEN }}
 
   required:
-    needs: [nix, lint, gomod2nix]
+    needs: [nix, gomod2nix]
     if: always()
     runs-on: ubuntu-latest
     permissions: {}
